@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-Wy9s6hX0.js";import{Dt as t,pt as n}from"./index-B-AsksA8.js";var r=e();function i({locale:e}){return(0,r.jsxs)(`div`,{className:`coach-heading`,children:[(0,r.jsx)(`img`,{src:n(`robot.png`),alt:t(`coach`,e)}),(0,r.jsxs)(`div`,{children:[(0,r.jsx)(`strong`,{children:t(`coach`,e)}),(0,r.jsx)(`small`,{children:t(`coachTag`,e)})]})]})}export{i as t};

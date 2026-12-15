@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-Wy9s6hX0.js";var t=e();function n(e,n,r){return(0,t.jsxs)(`div`,{className:`page-title`,children:[(0,t.jsx)(`h1`,{children:n}),r&&(0,t.jsx)(`p`,{children:r})]})}export{n as t};
