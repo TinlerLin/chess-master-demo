@@ -1,0 +1,1 @@
+import{At as e}from"./index-YmsgWIUu.js";var t=`#settings?section=family`,n={title:[`家长设置`,`家長設定`,`Family settings`],switchLearner:[`当前孩子档案`,`目前孩子檔案`,`Active learner profile`],viewReport:[`查看当前成长报告`,`查看目前成長報告`,`View this learner’s report`]};function r(t,r){return n[t][e(r)]}export{r as n,t};
