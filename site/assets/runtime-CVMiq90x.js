@@ -1,0 +1,1 @@
+var e=e=>`/chess-master-demo/media/`+e,t=`cm-demo:/chess-master-demo/:`,n=e=>localStorage.getItem(t+e),r=(e,n)=>{try{localStorage.setItem(t+e,n)}catch{}},i=(e,t)=>{try{return JSON.parse(n(e)||`null`)??t}catch{return t}};export{r as i,i as n,n as r,e as t};
