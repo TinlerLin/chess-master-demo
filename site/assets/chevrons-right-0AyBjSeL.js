@@ -1,0 +1,1 @@
+import{t as e}from"./createLucideIcon-C42_OD33.js";var t=e(`ChevronsRight`,[[`path`,{d:`m6 17 5-5-5-5`,key:`xnjwq`}],[`path`,{d:`m13 17 5-5-5-5`,key:`17xmmf`}]]);export{t};
